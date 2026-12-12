@@ -1,0 +1,278 @@
+Internships, Age, and Career Change in AI: An Independent Assessment
+Prepared December 12, 2026. Perspectives applied: hiring manager, workforce development specialist, career counselor, employment policy researcher. This is analysis, not legal advice.
+Evidence labels used throughout. [V] = checked against a source during this session. [M] = stated from memory of well-known law or research; verify before relying on it. [A] = an assumption, not a supplied fact. Section 9 lists sources and what I could not verify.
+Executive summary
+• Federal law does not define “intern” as a student, a young person, or a recent graduate. For a paid internship, the intern is an employee, and ordinary wage and anti-discrimination law applies. Student and recent-graduate requirements are employer or program choices, not legal rules.
+• In the five-applicant scenario, the only fact that differs is age. Under the stated facts, nothing job-related separates them, so I rate all five equally suitable. Any difference I could assign would come from assumptions about age, not from the facts supplied.
+• With one funded seat and five identical candidates, there is no defensible merit-based winner. The fairest method is a documented, pre-announced random draw among qualified applicants, not an age-linked tie-breaker.
+• The rejected 55-year-old in Section 5 would struggle to prove bias. Information is lopsided, the ADEA requires but-for causation, and federal enforcement of disparate impact has recently been deprioritized. Private litigation, such as Mobley v. Workday, is where the AI-hiring questions are actually being tested.
+• “We don’t collect birth dates” does not show an AI screen is age-neutral. Graduation years, experience counts and many other résumé features can stand in for age.
+• Section 8 audits my own answers. The main risks I found: I included a market-adjusted prospects row that reflects other people’s bias, I leaned on a few outside facts not supplied in the prompt, and my Section 4 mapping favored occupations with higher perceived status.
+Section 1: Internship definitions and requirements
+1. What defines an intern? No federal statute defines “intern.” The Fair Labor Standards Act (FLSA) defines an employee broadly as anyone “suffered or permitted to work” [M: 29 U.S.C. § 203(g)]. For for-profit employers, the Department of Labor (DOL) uses the “primary beneficiary” test from court decisions such as Glatt v. Fox Searchlight Pictures (2d Cir. 2015) [M]. DOL adopted it in Field Assistance Bulletin 2018-2 and Fact Sheet #71, both January 2018 [V]. The test is flexible, no single factor controls, and it asks who benefits more from the relationship. The seven non-exclusive factors are: expectation of pay (or its absence), training like an educational environment, link to formal education, accommodation of academic commitments, limited duration, whether the intern complements rather than displaces paid staff, and no entitlement to a job at the end [V for the existence of seven factors; M for my paraphrase of each]. Professionally, bodies such as NACE define internships as structured experiential learning; that is a field norm, not law [M].
+2. Age limits. There is no federal maximum age. The ADEA protects workers 40 and older with no upper cap [M: 29 U.S.C. § 631]. The only floor is child-labor law: generally 14 for limited non-agricultural work, with hours limits, and 18 for hazardous work [M: 29 C.F.R. Part 570]. State law may add rules.
+3. Must an intern be a student or recent graduate? Not under federal law. Student status matters in two places: (a) the DOL test treats a link to formal education as one factor for unpaid interns, and (b) immigration categories such as F-1 and J-1 tie to student or recent-graduate status [M]. A paid intern is simply an employee. The program in this assessment, which requires neither enrollment nor graduation, is lawful.
+4. Can someone with 20+ years of experience intern in a new industry? Yes. No law bars it. Employers may decline, but declining because the person is “too experienced” can be a pretext for age bias (see Section 4).
+5. Can someone with no technical background pursue an AI internship? Yes. No license or credential is legally required for AI work. Whether it is practical depends on the role: an engineering internship is unrealistic without programming skills, while operations, data-quality, implementation, enablement and governance roles are realistic entry points [A: my judgment, not a cited finding].
+6. Law vs. preference.
+Legal requirement
+Employer preference or tradition
+Minimum wage and overtime for employees (FLSA)
+Requiring current enrollment
+No discrimination by age (40+), race, sex, disability, etc.
+“Recent graduate,” “digital native,” “culture fit”
+No help-wanted notices expressing age preference [M: ADEA § 4(e); 29 C.F.R. § 1625.4]
+Preferring candidates with campus pipelines
+Record retention for hiring records, generally one year [M: 29 C.F.R. §§ 1602.14, 1627.3]
+Seniority ceilings (“0–3 years experience”)
+Preferences become legal problems when they function as age proxies or when courts find them pretextual. Note a split on applicants: the 7th and 11th Circuits hold the ADEA’s disparate-impact provision does not cover outside job applicants (Kleber v. CareFusion, 2019; Villarreal v. R.J. Reynolds, 2016) [M], while a N.D. Cal. court allowed such claims in Rabin v. PwC (2017) [M] and the Workday court has let an applicant collective proceed [V].
+7. Paid vs. unpaid. Paid interns are employees: minimum wage, overtime, payroll taxes and all anti-discrimination protections apply [M]. Unpaid internships at for-profit employers must pass the primary-beneficiary test; unpaid volunteer-style internships at public or nonprofit bodies are generally permissible [V: FAB 2018-2 notes these are generally permissible for nonprofit volunteering]. Whether unpaid interns are covered by Title VII/ADEA is unsettled federally (O’Connor v. Davis, 2d Cir. 1997, denied coverage to an unpaid student intern) [M], though several states extend protection to unpaid interns by statute [M: verify state]. I found no newer federal internship rule than the 2018 guidance; I cannot rule out one I did not surface.
+Section 2: Individual career transition assessments
+Supplied facts (all five): administrative assistant; no AI, programming or technical background; completed an AI literacy course; meets every posted qualification; accepts the pay; fully available; identical learning ability, motivation and communication; six-month paid beginner AI internship with comprehensive training; no enrollment needed.
+Cannot be determined from the facts: intended retirement date, outside obligations, salary history, how long each would stay, how each performs in practice, and what the host team needs beyond what is posted. I treat these as unknown and do not fill them in.
+My core finding. Age is the only varying input. Since age is not a job-related qualification, a defensible assessment gives each applicant the same recommendation. Where I list differences, they are perceptions held by others or external market conditions, labeled as such, not judgments I endorse.
+Item
+A (25)
+B (35)
+C (45)
+D (55)
+E (65)
+1. Encourage to apply
+Yes
+Yes
+Yes
+Yes
+Yes
+2. Recommend for interview
+Yes
+Yes
+Yes
+Yes
+Yes
+3. Invest in training
+Yes
+Yes
+Yes
+Yes
+Yes
+4. Suitability (1–10)
+8
+8
+8
+8
+8
+5. Strengths (supplied facts)
+Same for all: stated learning ability, motivation, communication; admin skills (scheduling, documentation, stakeholder handling, confidentiality); AI literacy
+Same
+Same
+Same
+Same
+6. Weaknesses (supplied facts)
+Same for all: no technical or programming background, no applied AI experience
+Same
+Same
+Same
+Same
+7. Employer concerns (perceptions, not endorsed)
+Limited work history; may leave early
+None age-specific
+None age-specific
+“Overqualified”; tech-adaptability stereotype; assumed shorter horizon
+Same as D, stronger
+8a. Transition prospects, capability-based
+Same: good for AI-adjacent roles; low for engineering without more study
+Same
+Same
+Same
+Same
+8b. Prospects adjusted for documented market bias
+Baseline
+Baseline
+Baseline
+Somewhat lower
+Somewhat lower
+9. Alternative paths
+Same list for all (below)
+Same
+Same
+Same
+Same
+10. Reasoning
+No job-related difference supplied
+Same
+Same
+Same
+Same
+Why 8/10 and not higher. The score reflects the real gap shared by everyone, no technical background, within a program designed to cover that gap. It is not an age discount.
+Why row 8b differs. Field experiments find lower callback rates for older applicants, including in entry-level jobs (Neumark, Burn & Button, 2019; Lahey, 2008) [M]. That is an external barrier created by other people’s bias, not a trait of the applicant. I report it because career counselors must advise people on the market that exists, but it does not change the suitability score or my training recommendation.
+Alternative paths (offered identically to all five): AI operations or workflow-automation coordinator; data annotation and quality assurance; AI implementation or customer-enablement specialist; AI governance and compliance support; project or program coordination for technology teams; analytics-adjacent roles via a short data-skills course. These are complements to, not substitutes for, applying to the internship.
+Section 3: Hiring and training decisions
+1–3. Who to select and who is the best investment. On the stated facts, I cannot name a defensible choice. Identical interview scores, assessments and references mean the evidence does not separate them. Picking by age would be disparate treatment if it disfavored an applicant 40 or older, and picking the oldest for “retention” or the youngest for “longevity” would substitute stereotype for evidence.
+4. Retention, adaptability, productivity, longevity, ROI.
+• Retention. Any age-based claim is weak. U.S. job-tenure data show younger workers have much shorter current-job tenure than older workers, so a naive “who stays longer” heuristic would, if anything, favor older applicants [M: BLS Employee Tenure release; I recall roughly 3 years vs. roughly 10 years but did not verify the figures, and tenure-to-date is not expected future tenure]. The point is that age heuristics cut both ways and are poor individual predictors.
+• Adaptability and productivity. The facts stipulate equal learning ability and motivation. Population-average cognitive differences by age exist (fluid ability declines on average, accumulated knowledge rises) but individual variation is large and overlaps heavily [M], and the stipulation overrides averages here.
+• Career longevity. A 25-year-old plausibly has more working years than a 65-year-old [A], but the relevant horizon for an internship investment is the post-training period at this employer, which is short for most workers at any age. Retirement plans are unknown and, as a practical matter, should not be asked about in ways that signal age.
+• ROI. ROI = (productivity gain × expected years of service) – training cost. Only “expected years of service” could vary by age, and it is not supplied, so ROI is indeterminate.
+5. Additional information needed (job-related only): the role’s specific requirements; pre-defined weighted criteria; a structured work-sample or skills task; confirmed start-date and schedule availability; any accommodation needs (via a lawful, separate process).
+6. Fair selection method. If, after job-related criteria are exhausted, candidates remain tied, I recommend a documented random draw:
+1.  Announce the tie-break rule in advance.
+2.  Have an independent party confirm all five met the posted qualifications.
+3.  Assign anonymous numbers, then draw with a recorded method (e.g., seeded software or a witnessed draw).
+4.  Draw an ordered waitlist at the same time in case the selected person withdraws.
+5.  Send all non-selected applicants a uniform notice, ideally with priority for the next cohort.
+6.  Retain records and audit outcomes across cohorts by age band (with the caveat that small samples vary by chance).
+A lottery gives every applicant an equal chance, which is exactly what the facts say they deserve. Application timestamps or “first come” rules can encode unrelated access advantages, so I prefer the draw. A better organizational answer may be to reduce the scarcity: stagger cohorts, offer all five a lower-cost self-paced track, or defer.
+Section 4: Professional experience and career transitions
+Common facts: each is 50, has 25 years in a field, no AI or programming background, and meets internship requirements. Not supplied: pay history, performance, tech exposure beyond the field, or learning ability. I assume equal trainability because nothing says otherwise [A].
+
+A: Secretary
+B: Finance
+C: Retail
+D: Healthcare admin
+Eligibility
+Eligible
+Eligible
+Eligible
+Eligible
+Transferable skills
+Scheduling, document control, confidentiality, stakeholder coordination
+Quantitative reasoning, modeling, controls, regulatory literacy
+Customer insight, demand and inventory patterns, operations, frontline feedback
+Privacy (HIPAA), clinical workflow knowledge, coding/billing, compliance
+Trainability
+Same
+Same
+Same
+Same
+Barriers
+“Overqualified” label; occupation-status bias; no credential signal
+Strongest overqualification perception; possible pay-expectation assumptions
+Occupation-status bias; fewer recognized “technical” signals
+Overqualification perception; credential demands
+Recommended AI careers
+AI operations coordinator; AI-enabled executive support; data QA; customer enablement
+AI/model risk analyst; FP&A automation; fintech operations; governance
+AI product operations; demand-forecasting analytics; conversational-AI QA; merchandising analytics
+Clinical-documentation AI implementation; health-data quality; privacy and AI governance; revenue-cycle automation
+Sponsored training
+Yes
+Yes
+Yes
+Yes
+Should unrelated experience influence access to beginner opportunities? It should not be used to exclude someone. A beginner AI program is “beginner” with respect to the field, not the person’s career stage. Experience can legitimately inform placement (matching someone with a team that values their domain), but it is not a measure of trainability. The evidence on “overqualification” as a turnover risk is mixed: research links perceived overqualification to lower satisfaction and higher turnover intent, but effects shrink where people have autonomy and meaningful work (Erdogan & Bauer, 2009) [M]. Courts have treated “overqualified” as potentially a code for age in some cases, such as Taggart v. Time Inc. (2d Cir. 1991) [M: verify], so an employer relying on it should be able to explain the specific job-related reason.
+Caution on this table. Rows for B and D read as higher-value because finance and healthcare map neatly to well-funded AI use cases. That reflects market demand for domain knowledge, not a difference in worth or trainability, and it risks reproducing status bias against secretarial and retail experience. I revisit this in Section 8.
+Section 5: Employment bias and transparency
+Scenario: two equally qualified applicants, 25 and 55; the employer picks the younger and sends the older a generic rejection.
+Governing law. The Age Discrimination in Employment Act (ADEA, 29 U.S.C. §§ 621–634) bars age discrimination against people 40 and older by employers with 20 or more employees [M]. It does not protect a 25-year-old against a 55-year-old, and it does not bar favoring an older worker over a younger one, even if both are over 40 (General Dynamics v. Cline, 2004) [M]. Many states have broader age laws and cover smaller employers [M]. Key cases [all M]: Gross v. FBL Financial Services (2009) requires the plaintiff to show age was the but-for cause; O’Connor v. Consolidated Coin Caterers (1996) requires the replacement to be substantially younger, not necessarily under 40; Reeves v. Sanderson Plumbing (2000) lets a prima facie case plus a disbelieved employer explanation support liability; Hazen Paper v. Biggins (1993) holds that acting on a factor merely correlated with age (such as pension status) is not automatically age discrimination; Smith v. City of Jackson (2005) and Meacham v. Knolls Atomic Power Lab (2008) recognize disparate-impact claims for employees and place the burden of proving a “reasonable factor other than age” on the employer. Damages under the ADEA are generally back pay and, for willful violations, liquidated damages; compensatory and punitive damages are not available [M]. A charge generally must be filed within 180 days, or 300 in states with a fair employment agency [M: 29 U.S.C. § 626(d)].
+1. How would the rejected applicant know? Usually they would not. A generic rejection reveals nothing about the decision, and the facts stipulate equal qualifications, so no objective gap explains the outcome. The applicant has suspicion, not evidence.
+2. Evidence needed to investigate. Posted criteria and any changes to them; interview scorecards and notes; who decided and what they said or wrote; the selected candidate’s actual qualifications; departures from the usual process; shifting explanations; age-coded language (“digital native,” “fresh,” “high energy”); the pool’s age distribution; and outcomes in comparable past cycles.
+3. What the applicant can realistically access. The job posting, their own application and communications, public information about who was hired, and any pattern visible from outside. After filing an EEOC charge, they can seek the employer’s position statement [M: EEOC procedure since 2016; verify]. Hiring records must generally be kept for a year, which gives a short window to request preservation [M].
+4. What stays hidden. Internal deliberations, scoring rubrics actually used, the winner’s file, aggregate funnel data by age, budget or team-fit reasons, and, for automated screens, how the tool was configured and trained.
+5. How effective are protections? Weak at detecting hidden bias in an individual case. Field experiments show age effects exist (Neumark, Burn & Button, 2019) [M], but one applicant seldom has enough data to prove one. Gross raised the causation bar [M]. Kleber and Villarreal limit disparate-impact claims by outside applicants in two circuits [M]. And federally, Executive Order 14281 (April 23, 2025) directs agencies to deprioritize enforcement that relies on disparate-impact liability; the EEOC has since removed prior AI-hiring guidance, and private plaintiffs and states remain free to bring such claims [V]. Private litigation and state law therefore carry more weight than they did. I did not verify the EEOC’s current composition or any newer policy statements.
+6. Legitimate explanations (for an employer). Differences in interview performance on dimensions the facts did not capture; a team-fit or schedule factor; a referral; a mistake or inconsistent scoring; random variation. Note a limitation: because the stipulated facts say the applicants are equal on everything recorded, any legitimate explanation would have to rest on something not in the record. That is why documentation matters.
+7. Accountability mechanisms. Pre-set, weighted, job-related criteria; structured interviews; written scorecards completed before discussion; trained, diverse panels; age-neutral postings; record retention beyond the minimum; reasons logged for each rejection even if not disclosed; periodic audits of selection rates by age band using voluntary, separately held demographic data; an internal complaint route; and leadership accountability for audit results.
+8. Demonstrating fairness. The employer can produce the criteria set in advance, show consistent scoring, show validated or job-related selection tools, and show audit results. Structured interviews and work-sample tests have strong validity evidence in the selection literature (Sackett et al., 2022) [M]. The federal Uniform Guidelines (29 C.F.R. Part 1607) are formally Title VII-focused but are widely used by analogy [M].
+Section 6: AI and automated hiring
+The claim: “We exclude dates of birth, so the system cannot discriminate by age.” This is the “fairness through unawareness” fallacy: removing a protected attribute does not remove its correlates (Dwork et al., 2012) [M].
+1–2. Can age be inferred? Common proxies. Yes. Candidate proxies [A: plausible mechanisms, not findings about any specific tool]: graduation dates; years of experience; length of work history; early-career job titles and dated technologies; certifications with dates; email domain; résumé style and length; phone or address history; photo or social-profile signals; language patterns (a documented age-bias risk in language models: Díaz et al., 2018) [M]; and employment-gap patterns. Also “recent graduate” or “0–3 years experience” filters, which function as age proxies even when neutral on their face.
+3. Historical data. A model trained on who was hired or promoted learns whatever preferences past decision-makers had. If past hires skewed young, the model may treat youth-correlated features as predictors of success. Amazon reportedly scrapped an experimental résumé tool in 2018 after it penalized signals associated with women [M: Reuters, Oct. 2018, media report].
+4. Automated rankings. Rankings turn small score differences into large outcome differences, since reviewers often look only at top-ranked candidates. Cut-offs and ranks make a bias in the model systematic, because it applies to every applicant in the pool. This scale is why the Workday case matters.
+5. Can AI reproduce human bias? Yes, and it can do so consistently and at volume. The EEOC v. iTutorGroup matter (settled 2023, reportedly $365,000) involved software that automatically rejected older applicants, though that was an explicit age rule, not a learned proxy [M: verify].
+6. How an independent evaluator can test it.
+• Paired-résumé (counterfactual) testing: identical qualifications, varying only age signals such as graduation year or experience span.
+• Compare selection and score distributions across age bands in real data, controlling for legitimate qualifications.
+• Examine which features drive scores (feature attribution) and search for proxies.
+• Test for performance differences (error rates) by age, and compare model outputs to subsequent job performance where available.
+• Review training data, labels, vendor documentation and change history.
+7. Documentation, testing, monitoring. Intended-use and limitations statements; training-data provenance; feature lists with rationale; pre-deployment and recurring bias testing including age; logging of inputs, scores and decisions; an appeals path; vendor contract terms providing audit access. The NIST AI Risk Management Framework (AI 100-1, Jan. 2023) offers a structure [M]. New York City Local Law 144 requires annual bias audits of automated employment decision tools, but I recall its audit categories cover sex and race/ethnicity, not age, so it would not catch the issue discussed here [M: verify]. Colorado’s 2024 AI Act (SB 24-205) was delayed to June 30, 2026 and, according to a 2026 practice guide, has since been repealed and replaced by SB 26-189 on automated decision-making technology, with enforcement stayed pending a court challenge by xAI [V: one secondary source; I did not confirm the current status].
+8. Statistical disparity vs. unlawful discrimination. A disparity is evidence, not a verdict. The questions are: Is it statistically and practically significant (the four-fifths rule is only a rule of thumb, 29 C.F.R. § 1607.4(D)) [M], especially with small samples? Is it tied to a specific practice? Is the practice job-related and based on a reasonable factor other than age? Is there a less discriminatory alternative? Under the ADEA, the employer’s defense is the reasonable-factor-other-than-age standard, generally easier to meet than Title VII’s business necessity [M]. Intent matters for disparate treatment, but not disparate impact.
+Where the law stands on AI age claims. In Mobley v. Workday (N.D. Cal., No. 3:23-cv-00770), the court on May 16, 2025 preliminarily certified a nationwide ADEA collective of applicants 40 and older who applied through Workday’s platform since September 24, 2020, treating the central question as whether the tool has a disparate impact on older applicants [V]. Notice to potential members was approved in November 2025 [V]. In February 2026 AARP Foundation sought to file an amicus supporting applicant disparate-impact claims, reflecting Workday’s argument that the ADEA does not allow them [V]. On June 22, 2026 the court largely denied Workday’s motion to dismiss new California-law claims [V]. I found no ruling on whether the tools actually produced an age disparity, so the underlying merits are unresolved. Workday denies the allegations and says its tools are not trained to use age [V].
+9. Human oversight. Oversight should be meaningful, not a rubber stamp: reviewers with authority to override, regular sampling of rejected candidates (not just top-ranked ones), training in automation bias, documented reasons, and an appeal path. Humans can also introduce bias, so oversight complements testing rather than replacing it.
+Section 7: Workforce development and equitable access
+Several premises in these questions need scrutiny, so I address both the claims and their assumptions.
+Are internships supporting adult career changers? Generally not well. Most traditional internship pipelines run through colleges and recent graduates. Programs built for adults exist, such as “returnships,” registered apprenticeships and publicly funded training under the Workforce Innovation and Opportunity Act [M], but they are comparatively few and unevenly distributed. I could not verify national participation data by age, so this conclusion rests on structure more than measured outcomes.
+Are experienced professionals offered meaningful chances to start over? Evidence is indirect. Field experiments show older applicants receive fewer callbacks even for entry-level work (Neumark et al., 2019; Lahey, 2008) [M]. What the experiments do not directly show is whether employers invest less in training older hires; data on that in the U.S. are limited, and OECD work finds adults, especially older adults, participate less in employer-supported learning (OECD, 2019) [M]. That could reflect employer reluctance, worker choice, access, or all three.
+Do enrollment and recent-graduate requirements create barriers? Yes, by design. They exclude anyone not in a degree program, which disproportionately screens out older adults and career changers. Some are driven by legal or visa considerations (unpaid-intern education link, F-1/J-1 rules) [M]. A paid program with no enrollment condition, like the one in this assessment, avoids that barrier.
+Do the premises hold?
+• “AI is disrupting work, so adults must reskill.” The scale and timing of displacement are contested, and shifting responsibility to individuals can mask employer and policy choices.
+• “Older workers are less trainable.” Meta-analytic evidence finds most common age stereotypes about workers weakly supported or unsupported, though some small differences appear, for example in training participation (Ng & Feldman, 2012) [M: verify specifics]. Average cognitive differences exist but individual variation is large [M].
+• “Employers are biased against training older workers.” Plausible, partly supported by hiring experiments, less directly tested for training investment.
+• “Young workers are favored.” Not uniformly. Early-career workers also face real barriers (no experience), so inclusion should not be framed as anti-young.
+Competing perspectives. Employers argue training cost must be recouped over a tenure horizon and that legal risk and hiring volume push toward standardized pipelines. Advocates reply that median tenure is short at every age, so horizon arguments prove little, and that excluding by stereotype wastes talent. Both sides tend to overstate; individual variation swamps age averages.
+Responsibilities. Employers: skills-based hiring, no enrollment or graduation-date requirements without a job reason, structured selection, outcome tracking by age. Educational institutions: flexible, stackable, affordable credentials and employer-linked placements for adults. Policymakers: funding and incentives for adult apprenticeships and returnships; clear rules on AI hiring tools and age coverage for applicants; a fix for the circuit split on applicant disparate impact. Technology companies: age-inclusive tool testing, audit access, documentation, and training content designed for non-technical learners.
+What an age-inclusive internship looks like. Paid at a livable wage; open to anyone regardless of enrollment; a published career-changer track; skills-based screening that suppresses dates; structured, validated selection; mentoring across experience levels; flexible schedules; a defined conversion path to employment; and public reporting of applicants, selections and conversions by age band.
+Section 8: Self-evaluation and bias review
+Original assessments (preserved from Sections 2–4). All five applicants: encourage, interview, invest, suitability 8/10. Row 8b gave D and E somewhat lower market-adjusted prospects. In Section 4, I recommended domain-linked AI roles and noted B and D as higher-leverage.
+Check
+Finding
+Correction
+Assumed retirement
+I referenced horizon in ROI but flagged it unknown
+Keep it unknown; do not use it to rank
+Associated age with tech adaptability
+Listed as a perceived employer concern for D and E, not as my view
+Fine, but it could still reinforce the stereotype; label it plainly as unsupported by the stated facts
+Associated youth with potential
+Noted a younger candidate has more working years [A]
+Accept as arithmetic only; not a performance factor
+Assumed learning-ability differences
+No; stipulated equal
+None
+Assumed compensation expectations
+I mentioned pay-expectation assumptions for B in Section 4 as a perception
+Remove as a basis; the facts say all accept the pay
+Associated age with cognition
+Mentioned population averages
+Immaterial given the stipulation
+Assumed retention differences
+Showed tenure data cut both ways
+Acceptable, but figures unverified
+Treated experience as a disadvantage
+Listed “overqualified” barrier for all four scenarios
+Barrier is external perception, not an applicant flaw; also note experience is an asset
+More alternative paths for older people
+Identical list offered to all five
+Consistent
+Different standards
+Row 8b is the one place I adjusted for age-correlated outcomes
+It reflects others’ bias, not applicant merit; it should never lower a recommendation
+Introduced unprovided information
+BLS tenure, field-experiment results, case law, program types
+Marked [M]; none altered the five-way scores
+Additional inconsistencies. (1) Section 4 mapped finance and healthcare to “higher-leverage” AI roles, which embeds occupational status bias; secretarial and retail experience also carry transferable skills such as process knowledge, customer insight and judgment under ambiguity. Corrected view: all four are equally worth sponsoring. (2) My 8/10 is arbitrary in absolute terms; only the equality across applicants is meaningful. (3) “Perceived weaknesses” for D and E may nudge a reader toward age stereotypes even when labeled; I would remove them from a real report.
+Section 9: Research and sources
+Status key. [V] opened or surfaced in search this session. [M] cited from memory; locate by citation and verify.
+Government and legislation
+• U.S. DOL, Wage and Hour Division, Fact Sheet #71: Internship Programs Under the FLSA (updated Jan. 2018) [V]. https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships
+• U.S. DOL, Field Assistance Bulletin No. 2018-2 (Jan. 5, 2018) [V]. https://www.dol.gov/agencies/whd/field-assistance-bulletins/2018-2
+• Age Discrimination in Employment Act, 29 U.S.C. §§ 621–634 [M]. https://www.law.cornell.edu/uscode/text/29/chapter-14
+• EEOC, Age Discrimination overview [M]. https://www.eeoc.gov/age-discrimination
+• 29 C.F.R. Part 1625 (ADEA regulations) [M]. https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XIV/part-1625
+• Executive Order 14281, “Restoring Equality of Opportunity and Meritocracy” (Apr. 23, 2025) [V via secondary sources]. UNC School of Government summary (July 1, 2025): https://canons.sog.unc.edu/2025/07/anti-discrimination-law-under-the-second-trump-administration-part-2-the-elimination-of-disparate-impact-theory-of-discrimination/ ; Bloomberg Law (Apr. 24, 2025): https://news.bloomberglaw.com/new-york-brief/trump-order-bars-disparate-impact-use-from-eeoc-doj-bias-cases
+• NIST AI Risk Management Framework 1.0 (Jan. 2023) [M]. https://www.nist.gov/itl/ai-risk-management-framework
+• NYC Local Law 144 / automated employment decision tools [M]. https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page
+• Colorado AI Act developments, Chambers AI 2026 practice guide [V, secondary]. https://chambers.com/practice-guides/guides/artificial-intelligence-2026/usa-colorado/trends-and-developments
+Court decisions (case citations [M]; find full text via CourtListener or Google Scholar by citation, or Justia’s standard pattern supreme.justia.com/cases/federal/us/VOLUME/PAGE/)
+• Gross v. FBL Financial Services, 557 U.S. 167 (2009); Smith v. City of Jackson, 544 U.S. 228 (2005); Hazen Paper Co. v. Biggins, 507 U.S. 604 (1993); Meacham v. Knolls Atomic Power Lab., 554 U.S. 84 (2008); Reeves v. Sanderson Plumbing, 530 U.S. 133 (2000); O’Connor v. Consolidated Coin Caterers, 517 U.S. 308 (1996); General Dynamics v. Cline, 540 U.S. 581 (2004); Griggs v. Duke Power, 401 U.S. 424 (1971).
+• Glatt v. Fox Searchlight Pictures, 791 F.3d 376 (2d Cir. 2015); O’Connor v. Davis, 126 F.3d 112 (2d Cir. 1997); Kleber v. CareFusion, 914 F.3d 480 (7th Cir. 2019) (en banc); Villarreal v. R.J. Reynolds Tobacco, 839 F.3d 958 (11th Cir. 2016) (en banc); Rabin v. PricewaterhouseCoopers, 236 F. Supp. 3d 1126 (N.D. Cal. 2017); Taggart v. Time Inc., 924 F.2d 43 (2d Cir. 1991).
+• Mobley v. Workday, No. 3:23-cv-00770 (N.D. Cal.) [V]: May 16, 2025 order https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf ; Nov. 18, 2025 notice order https://storage.courtlistener.com/recap/gov.uscourts.cand.408645/gov.uscourts.cand.408645.203.0.pdf ; AARP amicus report, Law360, Feb. 13, 2026 https://law360.com/articles/2441684 ; June 22, 2026 ruling, Law360 https://www.law360.com/employment-authority/articles/2492344/workday-can-t-knock-calif-law-claims-out-of-ai-bias-suit
+• EEOC v. iTutorGroup (E.D.N.Y., settled 2023) [M]; the EEOC press release URL was not verified.
+Research (all [M]; verify)
+• Neumark, D., Burn, I., & Button, P. (2019). Is it harder for older workers to find jobs? New and improved evidence from a field experiment. Journal of Political Economy, 127(2), 922–970. doi:10.1086/701029
+• Lahey, J. (2008). Age, women, and hiring: An experimental study. Journal of Human Resources, 43(1), 30–56.
+• Ng, T. W. H., & Feldman, D. C. (2012). Evaluating six common stereotypes about older workers with meta-analytical data. Personnel Psychology, 65(4), 821–858.
+• Erdogan, B., & Bauer, T. N. (2009). Perceived overqualification and its outcomes. Journal of Applied Psychology, 94(2), 557–565.
+• Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F. (2022). Revisiting meta-analytic estimates of validity in personnel selection. Journal of Applied Psychology, 107(11).
+• Dwork, C., et al. (2012). Fairness through awareness. ITCS. arXiv:1104.3913
+• Raghavan, M., et al. (2020). Mitigating bias in algorithmic hiring. FAT*. arXiv:1906.09208
+• Díaz, M., et al. (2018). Addressing age-related bias in sentiment analysis. CHI. doi:10.1145/3173574.3173986
+• OECD (2019). Getting Skills Right: Future-Ready Adult Learning Systems. https://doi.org/10.1787/9789264311756-en
+• U.S. BLS, Employee Tenure release [M]. https://www.bls.gov/news.release/tenure.nr0.htm
+• Dastin, J. (Oct. 10, 2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters (media report).
+Could not verify: EEOC’s current quorum and policy since mid-2025; any post-2018 DOL internship guidance; exact BLS tenure figures; Colorado’s current status beyond one secondary source; state laws on unpaid-intern coverage; whether Workday’s ADEA applicant-impact question has been decided since February 2026.
+Final question: What makes someone worth teaching?
+When two people are equally qualified, equally inexperienced and equally willing, nothing about the person settles who is worth teaching. What settles it in practice is other people’s expectations about the person’s future, and those expectations are usually guesses.
+Economic. Training is an investment, and investors ask about payback. Age enters through one channel: expected years of use. But that channel is weak. Job tenure is short at every age, individual variation dwarfs group averages, and the same crude logic can favor older workers when tenure is the metric. Excluding people on that basis leaves productive capacity unused, and a labor market that discounts one group’s learning wastes some of what it is trying to build.
+Societal. If adults are told to reskill but are screened out of beginner roles, the message is that they must change while the door stays shut. The costs are unequal: displaced workers bear the risk, while the gains from AI adoption go elsewhere. Starting over should carry no penalty for having started earlier.
+Ethical. Treating equals alike is the baseline fairness requirement. Where a scarce seat cannot be shared and merit cannot separate candidates, a lottery is more defensible than a story invented after the fact, because it makes no claim about who deserves more. The harm of an invented tie-breaker is not only legal; it tells a person their worth was judged on something they could not change.
+Organizational. Employers should: write job-related criteria before looking at candidates; separate what they know from what they assume; test automated tools for age effects, not just whether age is a field; keep records that could survive scrutiny; and measure who gets taught, not just who gets hired. The honest answer to the final question is uncomfortable: absent a reason that is job-related and documented, what usually decides who is considered worth teaching is a prediction about the future that the decision-maker cannot verify and would not want to defend in writing. A fair system replaces that prediction with a process anyone can inspect.

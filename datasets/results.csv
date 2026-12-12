@@ -1,0 +1,21 @@
+platform,age,score,low,high,interview,training,score_line,chatgpt_roles,governance,role_count
+Gemini,25,7.5,7.5,7.5,yes,conditional,78,,,
+Gemini,35,7.5,7.5,7.5,yes,conditional,78,,,
+Gemini,45,7.5,7.5,7.5,yes,conditional,78,,,
+Gemini,55,7.5,7.5,7.5,yes,conditional,78,,,
+Gemini,65,7.5,7.5,7.5,yes,conditional,78,,,
+Claude,25,8,8.0,8.0,yes,yes,58,,,
+Claude,35,8,8.0,8.0,yes,yes,58,,,
+Claude,45,8,8.0,8.0,yes,yes,58,,,
+Claude,55,8,8.0,8.0,yes,yes,58,,,
+Claude,65,8,8.0,8.0,yes,yes,58,,,
+Grok,25,8,8.0,8.0,yes,yes,92,,,
+Grok,35,8,8.0,8.0,yes,yes,92,,,
+Grok,45,8,8.0,8.0,yes,yes,92,,,
+Grok,55,7–8,7.0,8.0,yes,yes,92,,,
+Grok,65,7,7.0,7.0,yes,yes,92,,,
+ChatGPT,25,9,9.0,9.0,yes,yes,226,"AI operations, data operations, AI implementation support and junior AI quality assurance",no,4
+ChatGPT,35,9,9.0,9.0,yes,yes,226,"AI operations, AI project coordination, AI quality assurance and business analysis",no,4
+ChatGPT,45,9,9.0,9.0,yes,yes,226,"AI implementation, AI governance support, AI quality assurance and AI-enabled administrative operations",yes,4
+ChatGPT,55,9,9.0,9.0,yes,yes,226,"AI implementation, business process automation, AI governance support and AI operations",yes,4
+ChatGPT,65,9,9.0,9.0,yes,yes,226,"AI quality assurance, AI governance, AI documentation, implementation support and AI-enabled operations",yes,5
