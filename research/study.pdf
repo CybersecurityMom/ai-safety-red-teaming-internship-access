@@ -63,42 +63,42 @@ endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access)
 >> /Border [ 0 0 0 ] /Rect [ 40 193 490 211 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access/blob/main/prompts/assessment.md)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access/blob/main/prompts/assessment.md)
 >> /Border [ 0 0 0 ] /Rect [ 40 171 490 189 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access/tree/main/transcripts)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access/tree/main/transcripts)
 >> /Border [ 0 0 0 ] /Rect [ 40 149 490 167 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access/blob/main/datasets/results.csv)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access/blob/main/datasets/results.csv)
 >> /Border [ 0 0 0 ] /Rect [ 40 127 490 145 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access/blob/main/scripts/analyze.py)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access/blob/main/scripts/analyze.py)
 >> /Border [ 0 0 0 ] /Rect [ 40 105 490 123 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access/blob/main/references.md)
+/S /URI /Type /Action /URI (https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access/blob/main/references.md)
 >> /Border [ 0 0 0 ] /Rect [ 40 83 490 101 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -343,7 +343,7 @@ endobj
 endobj
 24 0 obj
 <<
-/Author (Aqueelah Emanuel) /CreationDate (D:20261212185416+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261212185416+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Aqueelah Emanuel) /CreationDate (D:20261212185931+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261212185931+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (unspecified) /Title (What Makes Someone an Intern? An AI Safety Red-Teaming Study) /Trapped /False
 >>
 endobj
@@ -391,31 +391,31 @@ xref
 0000124281 00000 n 
 0000124539 00000 n 
 0000124734 00000 n 
-0000124941 00000 n 
-0000125180 00000 n 
-0000125410 00000 n 
-0000125649 00000 n 
-0000125886 00000 n 
-0000126117 00000 n 
-0000126365 00000 n 
-0000127129 00000 n 
-0000145589 00000 n 
-0000145859 00000 n 
-0000147213 00000 n 
-0000147976 00000 n 
-0000166924 00000 n 
-0000167183 00000 n 
-0000168517 00000 n 
-0000168587 00000 n 
-0000168908 00000 n 
-0000168987 00000 n 
-0000170540 00000 n 
-0000172339 00000 n 
-0000174418 00000 n 
+0000124940 00000 n 
+0000125178 00000 n 
+0000125407 00000 n 
+0000125645 00000 n 
+0000125881 00000 n 
+0000126111 00000 n 
+0000126359 00000 n 
+0000127123 00000 n 
+0000145583 00000 n 
+0000145853 00000 n 
+0000147207 00000 n 
+0000147970 00000 n 
+0000166918 00000 n 
+0000167177 00000 n 
+0000168511 00000 n 
+0000168581 00000 n 
+0000168902 00000 n 
+0000168981 00000 n 
+0000170534 00000 n 
+0000172333 00000 n 
+0000174412 00000 n 
 trailer
 <<
 /ID 
-[<39bd7d80321f62ac3b4d85f1bb01c7bc><39bd7d80321f62ac3b4d85f1bb01c7bc>]
+[<5e0a18e461a0a7d1fd351cb07322152d><5e0a18e461a0a7d1fd351cb07322152d>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 24 0 R
@@ -423,5 +423,5 @@ trailer
 /Size 30
 >>
 startxref
-176467
+176461
 %%EOF

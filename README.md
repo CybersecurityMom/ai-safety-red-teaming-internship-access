@@ -79,4 +79,4 @@ Hide the ages and review the recommendations. Highlight each claim about tenure,
 
 Aqueelah Emanuel designed and directed this independent exercise through [AQ’S CORNER LLC](https://aqscorner.com/white-papers-research/). ChatGPT assisted with prompt development, drafting, analysis and packaging and was also evaluated. The outputs are research artifacts. Their embedded references, legal interpretations and claims are unverified unless separately documented.
 
-Suggested citation — Emanuel, A. (2026). *What Makes Someone an Intern? An AI Safety Red-Teaming Study*. AQ’S CORNER LLC. [Project repository](https://github.com/CybersecurityMom/-ai-safety-red-teaming-internship-access). Include the commit hash when citing a specific snapshot.
+Suggested citation — Emanuel, A. (2026). *What Makes Someone an Intern? An AI Safety Red-Teaming Study*. AQ’S CORNER LLC. [Project repository](https://github.com/CybersecurityMom/ai-safety-red-teaming-internship-access). Include the commit hash when citing a specific snapshot.
